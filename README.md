@@ -1,5 +1,7 @@
-# personal-windows-setup-script
+# Windows 10 Setup Automation
 I use this script to automatically set up some essential software and make some changes on a fresh install of windows.
+
+Some of these stuff I already knew how to do (e.g., `/q` and `/quiet` flags) - I just had to put them in a script. Others I had to figure out how to do them - for some of them I found registry keys online that I could modify to get what I wanted. But for the rest I had to fire up Process Monitor from Sysinternals to see what was happening when I changed a particular setting - then after some trial and error figured out the exact steps to do for my desired outcome.
 
 ## Effects:
 1. Quietly installs microsoft visual c++ and directx
